@@ -14,6 +14,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/imbadar/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/imbadar/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/imbadar/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,9 +30,11 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/imbadar/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/imbadar/LeetCode-Solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/imbadar/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/imbadar/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
