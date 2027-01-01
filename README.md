@@ -37,4 +37,8 @@
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/imbadar/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/imbadar/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0009-palindrome-number](https://github.com/imbadar/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 <!---LeetCode Topics End-->
